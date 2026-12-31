@@ -29,7 +29,20 @@ COMMON TYPE OF CYBERSECURITY
 8. Man-in-the-Middle (MITM) Attack
 
 
+
+
+
+
+
+
+
+
+
 INTRODUCTION TO CVE
+
+
+
+
 
 CVE (Common Vulnerabilities and Exposures) is a public system that identifies and tracks known cybersecurity vulnerabilities using unique identification numbers.
 
@@ -38,6 +51,9 @@ Example: CVE-2021-44228 – A critical Apache Log4j vulnerability that could all
 
 
 Why is CVE important?
+
+
+
 
 1. Identifies security vulnerabilities.
 2. Provides a unique ID to each vulnerability.
@@ -66,6 +82,13 @@ CVE-2021-44228 – Log4Shell
 - Attackers could exploit the weakness remotely.
 - It allowed remote code execution.
 - Developers released security updates to fix it.
+
+
+
+
+
+
+
 
 UNDERSTANDING TO CVSS
 
