@@ -1,4 +1,4 @@
-# cybersecurity writeups 
+9# cybersecurity writeups 
 my cybersecurity learning,journey, technical  writeups, security concept and pratical lab documentation
 
 
@@ -67,5 +67,64 @@ CVE-2021-44228 – Log4Shell
 - It allowed remote code execution.
 - Developers released security updates to fix it.
 
+UNDERSTANDING TO CVSS
+
+(common vulnerability scoring system)
+
+What is CVSS?
+
+CVSS is a standard system used in cybersecurity to measure the severity of security vulnerabilities in computer systems, applications, and networks.
+
+It helps security professionals understand how dangerous a vulnerability is and how urgently it should be fixed.
+
+Q2 Understanding CVSS
+
+CVSS assigns a numerical score between 0.0 and 10.0 to a vulnerability.
+
+1-A higher score means a more severe vulnerability.
+
+2- A lower score means a less severe vulnerability.
+
+For example, if a vulnerability has a CVSS score of 9.8, it is considered Critical and requires urgent attention.
+
+3. CVSS Severity Levels
+
+CVSS Score	                Severity
+0.0	                         None
+0.1–3.9.                   	Low
+4.0–6.9	                    Medium
+7.0–8.9.                    	High
+9.0–10.0.                  	Critical
+
+
+4. Main CVSS Metrics
+
+CVSS Base Score considers important factors:
+
+1. Attack Vector (AV): How can an attacker reach the vulnerability?
+2. Attack Complexity (AC): How difficult is exploiting it?
+3. Privileges Required (PR): Does the attacker need an account or permissions?
+4. User Interaction (UI): Does another user need to perform an action?
+5. Scope (S): Can the vulnerability affect other security components?
+6. Confidentiality (C): Can private information be exposed?
+7. Integrity (I): Can information be modified?
+8. Availability (A): Can a system or service become unavailable?
+
+6. Why is CVSS Important?
+
+- Identifies the severity of vulnerabilities.
+- Helps prioritize security fixes.
+- Helps organizations manage cybersecurity risks.
+- Supports security teams in making decisions.
+- Provides a common scoring system worldwide.
+
+7. Difference Between CVE and CVSS
+
+CVE	                             CVSS
+Identifies a vulnerability.   .	Measures its 
+                                 severity.
+Provides a unique ID.	           Provides  
+                                  numerical score.
+Example: CVE-XXXX	              Example: 9.8
 
 
