@@ -2,7 +2,7 @@
 my cybersecurity learning,journey, technical  writeups, security concept and pratical lab documentation
 
 
-What is cybersecurity 
+=What is cybersecurity 
 
 Cybersecurity protects computers, networks, applications, and digital information from cyberattacks, unauthorized access, damage, and theft.
 
