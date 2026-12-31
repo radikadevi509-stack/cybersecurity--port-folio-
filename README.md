@@ -36,3 +36,36 @@ CVE (Common Vulnerabilities and Exposures) is a public system that identifies an
 Example: CVE-2021-44228 – A critical Apache Log4j vulnerability that could allow attackers to execute malicious code remotely.
 
 
+
+Why is CVE important?
+
+1. Identifies security vulnerabilities.
+2. Provides a unique ID to each vulnerability.
+3. Helps security professionals understand risks.
+4. Helps organizations fix security weaknesses.
+5. Improves overall cybersecurity.
+
+
+CVE ID Format
+
+Every CVE has a unique identification number.
+
+Format: CVE-YYYY-NNNNN
+
+Example: CVE-2021-44228
+- CVE = Vulnerability identification system.
+- 2021 = Year the CVE ID was assigned.
+- 44228 = Unique identification number.
+
+Example of CVE
+
+Real-world vulnerability
+CVE-2021-44228 – Log4Shell
+- A critical vulnerability in Apache Log4j.
+- It affected applications using vulnerable versions of Log4j.
+- Attackers could exploit the weakness remotely.
+- It allowed remote code execution.
+- Developers released security updates to fix it.
+
+
+
