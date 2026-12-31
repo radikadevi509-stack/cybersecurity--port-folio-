@@ -28,3 +28,11 @@ COMMON TYPE OF CYBERSECURITY
 7. Denial-of-Service (DoS)
 8. Man-in-the-Middle (MITM) Attack
 
+
+INTRODUCTION TO CYBERSECURITY 
+
+CVE (Common Vulnerabilities and Exposures) is a public system that identifies and tracks known cybersecurity vulnerabilities using unique identification numbers.
+
+Example: CVE-2021-44228 – A critical Apache Log4j vulnerability that could allow attackers to execute malicious code remotely.
+
+
