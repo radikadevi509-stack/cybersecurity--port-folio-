@@ -29,7 +29,7 @@ COMMON TYPE OF CYBERSECURITY
 8. Man-in-the-Middle (MITM) Attack
 
 
-INTRODUCTION TO CYBERSECURITY 
+INTRODUCTION TO CVE
 
 CVE (Common Vulnerabilities and Exposures) is a public system that identifies and tracks known cybersecurity vulnerabilities using unique identification numbers.
 
