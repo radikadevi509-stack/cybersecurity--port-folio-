@@ -151,3 +151,232 @@ Provides a unique ID.	           Provides
 Example: CVE-XXXX	              Example: 9.8
 
 
+
+
+
+
+
+
+
+
+STRIDE Model in Cybersecurity
+
+
+STRIDE Model is a threat-modelling framework used in cybersecurity to identify, understand and prevent security threats in a computer system or application.
+
+STRIDE was developed by Microsoft.
+
+
+Six Types of STRIDE Mod
+
+
+Stride model
+STRIDE Model in Cybersecurity
+STRIDE Model is a threat-modelling framework used in cybersecurity to identify, understand and prevent security threats in a computer system or application.
+
+STRIDE was developed by Microsoft.
+
+Six Types of STRIDE Model
+Phishing awareness Images - Free Download on Magnific (formerly Freepik)
+
+
+
+
+1. S – Spoofing
+
+Pretending to be another user or identity to gain unauthorized access.
+
+Example: Attacker uses someone else's stolen login credentials.
+
+The Federal Union, Ministry of Education Email Modification
+
+2. T – Tampering
+
+Unauthorized modification of data or information.
+
+Example: Attacker changes information in a database.
+
+The Role of Audit Trails in Insider Threat Detection
+
+3. R – Repudiation
+
+Denying an action without proper evidence to prove who performed it.
+
+Example: A user denies making an online transaction.
+
+Illustration of Personal Information Leaking from a Laptop
+
+4. I – Information Disclosure
+
+Exposing confidential information to unauthorized people.
+
+Example: Personal information gets leaked from a database.
+
+Veľký slovenský hosting čelil druhému kyberútoku. Bol masívny a špecifický, aké mal následky | Živé.sk
+
+5. D – Denial of Service (DoS)
+
+Making a system or service unavailable to legitimate users.
+
+Example: A website becomes unavailable due to excessive malicious traffic.
+
+Elevating your Access: Privilege Escalation - Cybersecurity
+
+6. E – Elevation of Privilege
+
+Gaining higher access permissions without authorization.
+
+Example: A normal user gains administrator-level access.
+
+
+
+
+
+STRIDE Model Summary
+
+
+Letter	           Threat.              	Meaning 
+
+S.               spoofing.            Fake identity 
+
+T.              Tampering.            changingdata
+
+R.             Repudiation.          Denying action 
+
+
+I.            Information         Data leakage
+               Disclosure 
+
+D.       Denial of service.       service                
+
+                                  unavailable 
+                 
+
+E.        Elevation of          Unauthorised higher
+            privilege.          access
+
+
+
+
+
+How to prevent STRIDE threats?
+
+
+1. Spoofing – Use Multi-Factor Authentication (MFA).
+2. Tampering – Use data integrity checks.
+3. Repudiation – Maintain audit logs.
+4. Information Disclosure – Use encryption.
+5. Denial of Service – Use rate limiting and traffic protection.
+6. Elevation of Privilege – Apply access control and least privilege.
+          
+
+
+
+
+
+
+
+
+
+
+TCP and UDP in Computer Networks
+
+
+TCP and UDP are two main communication protocols used to transfer data over the internet. Both work at the Transport Layer (Layer 4) of the OSI model.
+
+
+1. TCP (Transmission Control Protocol)
+
+Definition: TCP is a connection-oriented protocol that provides reliable and ordered data transmission between devices.
+
+
+
+Features:
+
+1. Connection-oriented.
+2. Reliable data transfer.
+3. Ensures data arrives in order.
+4. Error detection and recovery.
+5. Uses acknowledgements.
+
+Examples:
+
+- Web browsing (HTTPS)
+- Email
+- File transfer
+- Online banking
+
+
+
+
+2. UDP (User Datagram Protocol)
+
+
+Definition: UDP is a connectionless protocol that sends data quickly without guaranteeing delivery or order.
+
+
+
+Features:
+
+1. Connectionless.
+2. Faster and lightweight.
+3. No delivery guarantee.
+4. No acknowledgements.
+5. Less overhead.
+
+
+Examples:
+- Online gaming
+- Live video streaming
+- Voice calls
+- DNS queries
+
+
+Difference Between TCP and UDP
+
+
+
+TCP.                       	      UDP
+
+Connection-oriented	         Connectionless
+Reliable	                 No delivery guarantee
+Generally slower.        	Generally faster
+Ordered delivery	         No order guarantee
+Uses acknowledgements	    No acknowledgements
+More overhead	            Less overhead
+
+
+
+Real-Life Example
+
+- TCP: Sending a document through email. Correct delivery matters.
+
+- UDP: Live video call. Fast communication matters, and a little data loss may be acceptable
+
+
+
+
+
+
+
+CSRF
+
+CSRF (Cross-Site Request Forgery)
+
+
+1. Definition
+
+CSRF (Cross-Site Request Forgery) is a web security attack in which an attacker tricks a logged-in user into performing an unwanted action on a website without their knowledge or permission.
+
+It is also known as a one-click attack or session riding.
+
+
+4. Types of CSRF
+
+1. GET-based CSRF: An unwanted action is triggered through a GET request.
+2. POST-based CSRF: An unwanted action is triggered through a POST request.
+3. Login CSRF: An attacker attempts to make a victim log into an account controlled by the attacker.
+
+
+
+
