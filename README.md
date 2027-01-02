@@ -1,4 +1,5 @@
-9# cybersecurity writeups 
+
+How CSRF worksHow CSRF works9# cybersecurity writeups 
 my cybersecurity learning,journey, technical  writeups, security concept and pratical lab documentation
 
 
@@ -380,3 +381,94 @@ It is also known as a one-click attack or session riding.
 
 
 
+
+How CSRF works
+
+
+
+
+1. User logs in to a trusted website (e.g., a banking website).
+2. User's browser saves the authentication cookie.
+3. Attacker tricks the user into visiting a malicious website.
+4. Malicious website causes the browser to send an unwanted request.
+5. The trusted website may accept the request because the browser includes the user's authentication cookie.
+
+
+
+
+
+
+
+Prevention of CSRF
+
+- CSRF Tokens: Use unique tokens to validate requests.
+- SameSite Cookies: Restrict when cookies are sent across sites.
+- Origin Validation: Verify the request's origin.
+- Re-authentication: Ask users to confirm sensitive actions.
+
+
+XSS Fundamentals (Cross-Site Scripting)
+
+1. What is XSS?
+
+XSS stands for Cross-Site Scripting. It is a web application security vulnerability in which an attacker injects malicious JavaScript into a website, which can execute in another user's browser.
+
+
+2. Basic fundamentals of XSS
+
+1. Injection: Inserting malicious code into a website.
+2. JavaScript: Language that can be used in malicious scripts.
+3. Browser: Executes website scripts.
+4. Input Validation: Checking user-provided data.
+5. Output Encoding: Safely displaying user input.
+6. Web Vulnerability: A weakness in website security.
+
+
+3. Types of XSS
+
+- Stored XSS: Malicious input is saved on the website.
+- Reflected XSS: Malicious input is reflected in the website response.
+- DOM-Based XSS: Unsafe JavaScript processing causes script execution in the browser.
+
+
+
+5. Effects of XSS
+
+- Stealing sensitive information.
+- Account misuse.
+- Website content manipulation.
+- Phishing attacks.
+- Unauthorized actions.
+
+
+6. Prevention of XSS
+
+- Input validation.
+- Output encoding.
+- Content Security Policy (CSP).
+- Secure cookie configuration.
+- Safe JavaScript coding practices.
+
+
+7. How does XSS work
+
+
+             Attackers 
+
+                 !
+
+            Injects malicious input
+
+                 !
+
+           vulnerable Website 
+
+                  !
+
+            victims  Browser 
+
+
+
+
+
+                 
